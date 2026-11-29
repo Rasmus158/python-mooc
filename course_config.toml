@@ -335,3 +335,75 @@ checksum = "b8bdcee3927933e8955479392bcff31a"
 [exercises.osa06-19_virheelliset_lottonumerot]
 id = 306003
 checksum = "f1190a359da3441c93c1405a03a03bc8"
+
+[exercises.osa07-01_hypotenuusa]
+id = 306063
+checksum = "dbc16e29ad2466830cfbadd0fa86ce4a"
+
+[exercises.osa07-02_erikoismerkit]
+id = 306064
+checksum = "0c918255a9f2e391634c868baeb61058"
+
+[exercises.osa07-03_murtoluvuilla_laskeminen]
+id = 306071
+checksum = "0ca191f00149c6916dc000d3a8d70052"
+
+[exercises.osa07-04_lottonumerot]
+id = 306069
+checksum = "26880bfeb2d957c6b122ab6ada28ed25"
+
+[exercises.osa07-05_salasanan_arpoja_1]
+id = 306060
+checksum = "5f853f7050f1fd179031a1e5125297fd"
+
+[exercises.osa07-06_salasanan_arpoja_2]
+id = 306059
+checksum = "26128094fdf7dcf8cb6e845faec2f227"
+
+[exercises.osa07-07_noppasimulaatio]
+id = 306066
+checksum = "cb17ec058a40288247181109e5eb948e"
+
+[exercises.osa07-08_satunnaiset_sanat]
+id = 306058
+checksum = "586d54a23b42d8c5f757d8da27026761"
+
+[exercises.osa07-09_kuinka_vanha]
+id = 306073
+checksum = "5f4764e6a23a33d3576ca4477a878912"
+
+[exercises.osa07-10_henkilotunnus_oikein]
+id = 306067
+checksum = "da125b6cc27c8c8bdec2946151d53466"
+
+[exercises.osa07-11_ruutuaika]
+id = 306061
+checksum = "f2530b0831875d5a7fa666b6542ca4ff"
+
+[exercises.osa07-12_jsontiedostot]
+id = 306056
+checksum = "bd2cb9275c793ae9d32c0d1e7c0a8894"
+
+[exercises.osa07-13_kurssistatistiikka]
+id = 306072
+checksum = "1ef4416b776da89f675c4def76a36046"
+
+[exercises.osa07-14_kuka_huijasi]
+id = 306068
+checksum = "e163c272dcd2375be9b08fcc66a60482"
+
+[exercises.osa07-15_kuka_huijasi_2]
+id = 306065
+checksum = "473f4537dbdc33d53425a2c69fa7019e"
+
+[exercises.osa07-16_spellchecker_versio2]
+id = 306057
+checksum = "846b2b56bebd002c55d378a4e895514f"
+
+[exercises.osa07-17_merkkiapuri]
+id = 306070
+checksum = "5b412b0e8293dbcf8b79082dc175abe4"
+
+[exercises.osa07-18_oma_ohjelmointikieli]
+id = 306062
+checksum = "7800bcb8552d78ba57b2bdaf78306aca"
