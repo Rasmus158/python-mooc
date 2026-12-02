@@ -10,7 +10,7 @@ def suodata_laskut():
             with open("vaarat.csv", "w") as tiedosto_vaarat:
                 oppilaat = []
                 sisalto = tiedosto_laskut.read()
-                rivit = sisalto.split("\n")
+                rivit = sisalto.split("\n"
                 for rivi in rivit:
                     oppilaat.append(rivi)
                 for oppilas in oppilaat:
