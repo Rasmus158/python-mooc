@@ -407,3 +407,67 @@ checksum = "5b412b0e8293dbcf8b79082dc175abe4"
 [exercises.osa07-18_oma_ohjelmointikieli]
 id = 306062
 checksum = "7800bcb8552d78ba57b2bdaf78306aca"
+
+[exercises.osa08-01_pienin_keskiarvo]
+id = 305974
+checksum = "367d4391a009d0a4433b7295c90bde33"
+
+[exercises.osa08-02_rivien_summmat]
+id = 305973
+checksum = "d19ffec1caa07c134f84a0505df26a0b"
+
+[exercises.osa08-03_vuodet_listaan]
+id = 305971
+checksum = "ae5efa10da034ed194c5ef432eb59034"
+
+[exercises.osa08-04_kauppalista]
+id = 305982
+checksum = "f8c55ad9f4dc3f1d65cf34cc54bce2c6"
+
+[exercises.osa08-06_kirja]
+id = 305981
+checksum = "131b31f7cdd0950314fe6a90940e8e17"
+
+[exercises.osa08-07_kirjoita_luokat]
+id = 305983
+checksum = "3d77511fdd667fa9abb591d9c9fb5102"
+
+[exercises.osa08-07b_muodosta_lemmikki]
+id = 305980
+checksum = "037c55f5a1f4ba2606a6ae0572db9c37"
+
+[exercises.osa08-08_vanhempi_kirja]
+id = 305972
+checksum = "78545126f7f2fd931748dbc53d69058c"
+
+[exercises.osa08-09_genren_kirjat]
+id = 305978
+checksum = "1560899bc509b49f5ce088c47cc6348a"
+
+[exercises.osa08-10_vaheneva_laskuri]
+id = 305969
+checksum = "349a257ac74178d33d5b8be45a0d6f57"
+
+[exercises.osa08-10b_etu_ja_sukunimi]
+id = 305975
+checksum = "b2f2a90bb604b401acc1b3529269470a"
+
+[exercises.osa08-11_lukutilasto]
+id = 305977
+checksum = "b96fb7cca559237b361826b23a484b46"
+
+[exercises.osa08-11a_sekuntikello]
+id = 305968
+checksum = "cffa19f03edd683c403a97b23f056ccf"
+
+[exercises.osa08-12_kello]
+id = 305976
+checksum = "f34e7c7b50292f8ca8e2ab59c26d634d"
+
+[exercises.osa08-13_maksukortti]
+id = 305970
+checksum = "6dd064c8c2b19cac49e6e2c72f9c2eb9"
+
+[exercises.osa08-14_sarja]
+id = 305979
+checksum = "995ca2617ceb812355631de18089fbf8"

@@ -12,4 +12,4 @@ def huijarit():
         return kohta
 
 if __name__=="__main__":
-    print(kohta)
+    print(kohtagitp)
