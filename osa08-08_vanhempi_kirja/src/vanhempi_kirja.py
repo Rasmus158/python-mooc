@@ -13,9 +13,11 @@ class Kirja:
 def vanhempi_kirja(kirja1: Kirja, kirja2: Kirja):
     if kirja1.kirjoitusvuosi > kirja2.kirjoitusvuosi:
         print(f"{kirja2.nimi} on vanhempi, se kirjoitettiin {kirja2.kirjoitusvuosi}")
-        print(f"{kirja1.nimi}")
     if kirja1.kirjoitusvuosi < kirja2.kirjoitusvuosi:
-        print("kakka2")
+        print(f"{kirja1.nimi} on vanhempi, se kirjoitettiin {kirja1.kirjoitusvuosi}")
+    
+    if kirja1.kirjoitusvuosi == kirja2.kirjoitusvuosi:
+        print(f"{kirja1.nimi} ja {kirja2.nimi} kirjoitettiin {kirja1.kirjoitusvuosi}")
 
     
 
