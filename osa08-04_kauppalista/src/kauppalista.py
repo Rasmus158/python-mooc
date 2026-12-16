@@ -31,5 +31,5 @@ if __name__ == "__main__":
     lista.lisaa("omenat", 5)
     lista.lisaa("ananas", 1)
 
-    print(tuotteita_yhteensa(lista))
+ush    print(tuotteita_yhteensa(lista))
 # ----------------------
